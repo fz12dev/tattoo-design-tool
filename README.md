@@ -1,34 +1,32 @@
-# InkPulse 🖋️
+# 🎨 Tattoo Design Tool
 
-AI-powered Tattoo Design & Placement Studio.
-
-InkPulse allows users to generate custom tattoo designs using AI, preview them on body placements, and export high-resolution artwork.
+A modern AI-powered tattoo design application built with React, TypeScript, Tailwind CSS, and Vite.
 
 ## ✨ Features
 
-- 🎨 AI Tattoo Generation
-- 🖋️ Text Tattoo Creator
-- 🧍 Body Placement Preview
-- 📤 High-Resolution PNG Export
-- 💾 Save Designs
-- 🔗 Share with Tattoo Artists
+- 🖌️ Interactive tattoo canvas
+- 🖼️ Upload and position images
+- ✏️ Add and customize text
+- 🎨 Color adjustments
+- 📐 Resize, rotate, and drag elements
+- 🌓 Modern responsive UI
+- 📤 Export design as PNG
+- ⚡ Fast performance with Vite
 
 ## 🛠️ Tech Stack
 
 - React
 - TypeScript
-- Tailwind CSS
 - Vite
-- Framer Motion
-- Konva.js
-- Supabase
+- Tailwind CSS
+- shadcn/ui
+- Lucide React
+- html-to-image
 
-## 🚀 Getting Started & 🛠️ Save and Commit
+## 📦 Installation
 
 ```bash
+git clone https://github.com/fz12dev/tattoo-design-tool.git
+cd tattoo-design-tool
 npm install
 npm run dev
-
-git add README.md
-git commit -m "Add project README"
-git push
